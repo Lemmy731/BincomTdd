@@ -1,0 +1,14 @@
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\bin\Debug\net8.0\BincomTdd.exe
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\bin\Debug\net8.0\BincomTdd.deps.json
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\bin\Debug\net8.0\BincomTdd.runtimeconfig.json
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\bin\Debug\net8.0\BincomTdd.dll
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\bin\Debug\net8.0\BincomTdd.pdb
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\BincomTdd.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\BincomTdd.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\BincomTdd.AssemblyInfo.cs
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\BincomTdd.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\BincomTdd.dll
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\refint\BincomTdd.dll
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\BincomTdd.pdb
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\BincomTdd.genruntimeconfig.cache
+C:\Users\hp\source\repos\BincomTdd\BincomTdd\obj\Debug\net8.0\ref\BincomTdd.dll
